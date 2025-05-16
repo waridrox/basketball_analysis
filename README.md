@@ -36,7 +36,7 @@ Training notebooks are included to help you customize and fine-tune models to su
 
 Below is the final annotated output video.
 
-[![BasketBall Analysis Demo Video](https://img.youtube.com/vi/xWpP0LjEUng/0.jpg)](https://youtu.be/xWpP0LjEUng)
+[![BasketBall Analysis Demo Video](https://img.youtube.com/vi/xWpP0LjEUng/0.jpg)](https://drive.google.com/file/d/1H3yNRHXFB0CdWa4TyZ5JDdqKh8vplr-f/view?usp=sharing)
 
 ## 🔧 Prerequisites
 
@@ -80,12 +80,12 @@ This repository relies on trained models for detecting basketballs, players, and
 
 1. Download the Pretrained Weights
 
-   - ball_detector_model.pt  
-     (https://drive.google.com/file/d/1KejdrcEnto2AKjdgdo1U1syr5gODp6EL/view?usp=sharing)
+   - ball_detector_model.pt
+     (https://drive.google.com/file/d/1PfuA1OBHQdPFZWPPPvbQVK0Os4U2SvHy/view?usp=sharing)  
    - court_keypoint_detector.pt  
-     (https://drive.google.com/file/d/1nGoG-pUkSg4bWAUIeQ8aN6n7O1fOkXU0/view?usp=sharing)
+     (https://drive.google.com/file/d/1loddU671DcQMMpZNn5JtWJOshPCToGuj/view?usp=sharing)
    - player_detector.pt  
-     (https://drive.google.com/file/d/1fVBLZtPy9Yu6Tf186oS4siotkioHBLHy/view?usp=sharing)
+     (https://drive.google.com/file/d/1yP7mZSJOnGqDsVyE-5Nif7O1hCWJnWLa/view?usp=sharing)
 
    Simply download these files and place them into the `models/` folder in your project. This allows you to run the pipelines without manually retraining.
 
